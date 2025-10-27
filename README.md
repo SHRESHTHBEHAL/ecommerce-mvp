@@ -2,6 +2,13 @@
 
 This is a simple e-commerce web app I built for my Next.js assignment. It's basically a product catalog where you can browse items, view details, and manage products through an admin panel. I wanted to try out different rendering methods in Next.js, so each page uses a different strategy.
 
+## 🚀 Live Demo
+
+**[View Live Site](https://ecommerce-mvp-silk.vercel.app/)**
+
+- Admin Panel: https://ecommerce-mvp-silk.vercel.app/admin (password: `changeme`)
+- GitHub Repo: https://github.com/SHRESHTHBEHAL/ecommerce-mvp
+
 ## What It Does
 
 The app has a homepage that shows all products with a search bar, individual product pages that update periodically, a dashboard with some stats, and an admin section where you can add or edit products. All the data is stored in a JSON file, which keeps things simple without needing a database.
