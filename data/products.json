@@ -1,0 +1,57 @@
+[
+  {
+    "id": "1",
+    "name": "Wireless Bluetooth Headphones",
+    "slug": "wireless-headphones",
+    "price": 79.94,
+    "description": "Premium noise-cancelling wireless headphones with 30-hour battery life. Features advanced Bluetooth 5.0 technology, comfortable over-ear design, and crystal-clear audio quality.",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500",
+    "category": "Electronics",
+    "stock": 40,
+    "featured": true
+  },
+  {
+    "id": "2",
+    "name": "Organic Cotton T-Shirt",
+    "slug": "organic-cotton-tshirt",
+    "price": 24.99,
+    "description": "100% organic cotton t-shirt with a modern fit. Sustainably sourced and ethically manufactured. Available in multiple colors and sizes.",
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500",
+    "category": "Clothing",
+    "stock": 120,
+    "featured": false
+  },
+  {
+    "id": "3",
+    "name": "Stainless Steel Water Bottle",
+    "slug": "steel-water-bottle",
+    "price": 29.99,
+    "description": "Eco-friendly insulated water bottle keeps drinks cold for 24 hours or hot for 12 hours. BPA-free, leak-proof design with wide mouth opening.",
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=500",
+    "category": "Home & Kitchen",
+    "stock": 78,
+    "featured": true
+  },
+  {
+    "id": "4",
+    "name": "Yoga Mat Premium",
+    "slug": "yoga-mat-premium",
+    "price": 49.99,
+    "description": "Non-slip yoga mat with extra cushioning for comfort during practice. Made from eco-friendly TPE material, includes carrying strap.",
+    "image": "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=500",
+    "category": "Sports & Fitness",
+    "stock": 34,
+    "featured": false
+  },
+  {
+    "id": "5",
+    "name": "Smart Fitness Tracker",
+    "slug": "smart-fitness-tracker",
+    "price": 129.99,
+    "description": "Advanced fitness tracker with heart rate monitoring, sleep tracking, and GPS. Water-resistant design with 7-day battery life and smartphone notifications.",
+    "image": "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=500",
+    "category": "Electronics",
+    "stock": 56,
+    "featured": true
+  }
+]
