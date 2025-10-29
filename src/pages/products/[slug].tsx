@@ -1,5 +1,6 @@
 import { GetStaticPaths, GetStaticProps } from 'next';
 import Head from 'next/head';
+import PageShell from '@/components/PageShell';
 import { Product } from '@/types/product';
 import { promises as fs } from 'fs';
 import path from 'path';
@@ -16,17 +17,8 @@ export default function ProductPage({ product }: ProductPageProps) {
         <meta name="description" content={product.description} />
       </Head>
 
-      <div className="container">
-        <header className="header">
-          <h1>E-commerce Store</h1>
-          <nav className="nav">
-            <a href="/">Home</a>
-            <a href="/dashboard">Dashboard</a>
-            <a href="/admin">Admin</a>
-          </nav>
-        </header>
-
-        <main className="main">
+      <PageShell>
+        <div className="container">
           <div className="product-detail">
             <div className="product-detail-image">
               <img src={product.image} alt={product.name} />
@@ -45,12 +37,8 @@ export default function ProductPage({ product }: ProductPageProps) {
               <button className="btn btn-primary">Add to Cart</button>
             </div>
           </div>
-        </main>
-
-        <footer className="footer">
-          <p>© 2025 E-commerce Store. Built by Shreshth Behal</p>
-        </footer>
-      </div>
+        </div>
+      </PageShell>
     </>
   );
 }

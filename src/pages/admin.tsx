@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import Head from 'next/head';
+import PageShell from '@/components/PageShell';
 import ProductForm from '@/components/ProductForm';
 import { Product, CreateProductInput } from '@/types/product';
 
@@ -110,52 +111,37 @@ export default function Admin() {
           <meta name="description" content="Admin authentication" />
         </Head>
 
-        <div className="container">
-          <header className="header">
-            <h1>Admin Panel</h1>
-            <nav className="nav">
-              <a href="/">Home</a>
-              <a href="/dashboard">Dashboard</a>
-              <a href="/admin">Admin</a>
-            </nav>
-          </header>
-
-          <main className="main">
-            <div className="admin-login">
-              <h2>Admin Authentication Required</h2>
-              <p style={{ 
-                color: '#7f8c8d', 
-                marginBottom: '20px', 
-                padding: '15px', 
-                backgroundColor: '#f8f9fa', 
-                borderRadius: '6px',
-                border: '1px solid #e1e8ed'
-              }}>
-                <strong>Demo Mode:</strong> Use password "<strong>changeme</strong>" to access the admin panel
-              </p>
-              {message && <div className="message error">{message}</div>}
-              <div className="login-form">
-                <label htmlFor="authKey">Enter Admin Key:</label>
-                <input
-                  type="password"
-                  id="authKey"
-                  value={authKey}
-                  onChange={(e) => setAuthKey(e.target.value)}
-                  onKeyPress={(e) => e.key === 'Enter' && handleLogin()}
-                  placeholder="Admin key"
-                  className="admin-key-input"
-                />
-                <button onClick={handleLogin} className="btn btn-primary">
-                  Login
-                </button>
-              </div>
+        <PageShell>
+          <div className="admin-login">
+            <h2>Admin Authentication Required</h2>
+            <p style={{ 
+              color: '#7f8c8d', 
+              marginBottom: '20px', 
+              padding: '15px', 
+              backgroundColor: '#f8f9fa', 
+              borderRadius: '6px',
+              border: '1px solid #e1e8ed'
+            }}>
+              <strong>Demo Mode:</strong> Use password "<strong>changeme</strong>" to access the admin panel
+            </p>
+            {message && <div className="message error">{message}</div>}
+            <div className="login-form">
+              <label htmlFor="authKey">Enter Admin Key:</label>
+              <input
+                type="password"
+                id="authKey"
+                value={authKey}
+                onChange={(e) => setAuthKey(e.target.value)}
+                onKeyPress={(e) => e.key === 'Enter' && handleLogin()}
+                placeholder="Admin key"
+                className="admin-key-input"
+              />
+              <button onClick={handleLogin} className="btn btn-primary">
+                Login
+              </button>
             </div>
-          </main>
-
-          <footer className="footer">
-            <p>© 2025 E-commerce Store. Built by Shreshth Behal</p>
-          </footer>
-        </div>
+          </div>
+        </PageShell>
       </>
     );
   }
@@ -167,20 +153,11 @@ export default function Admin() {
         <meta name="description" content="Manage your products" />
       </Head>
 
-      <div className="container">
-        <header className="header">
-          <h1>Admin Panel</h1>
-          <nav className="nav">
-            <a href="/">Home</a>
-            <a href="/dashboard">Dashboard</a>
-            <a href="/admin">Admin</a>
-          </nav>
-        </header>
-
-        <main className="main">
+      <PageShell>
+        <div className="container">
           <div className="admin-section">
             <div className="admin-header">
-              <h2>Product Management</h2>
+              <h1 style={{ color: 'var(--color-secondary)' }}>Product Management</h1>
               {!showForm && (
                 <button
                   className="btn btn-primary"
@@ -249,12 +226,8 @@ export default function Admin() {
               )}
             </div>
           </div>
-        </main>
-
-        <footer className="footer">
-          <p>© 2025 E-commerce Store. Built by Shreshth Behal</p>
-        </footer>
-      </div>
+        </div>
+      </PageShell>
     </>
   );
 }

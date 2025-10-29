@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { GetStaticProps } from 'next';
 import Head from 'next/head';
+import PageShell from '@/components/PageShell';
 import ProductCard from '@/components/ProductCard';
 import { Product } from '@/types/product';
 import { promises as fs } from 'fs';
@@ -25,17 +26,10 @@ export default function Home({ products }: HomeProps) {
         <meta name="description" content="Browse our amazing product catalog" />
       </Head>
 
-      <div className="container">
-        <header className="header">
-          <h1>Welcome to Our Store</h1>
-          <nav className="nav">
-            <a href="/">Home</a>
-            <a href="/dashboard">Dashboard</a>
-            <a href="/admin">Admin</a>
-          </nav>
-        </header>
-
-        <main className="main">
+      <PageShell>
+        <div className="container">
+          <h1 style={{ marginBottom: '30px', color: 'var(--color-secondary)' }}>Welcome to Our Store</h1>
+          
           <div className="search-section">
             <input
               type="text"
@@ -55,12 +49,8 @@ export default function Home({ products }: HomeProps) {
               <p className="no-results">No products found</p>
             )}
           </div>
-        </main>
-
-        <footer className="footer">
-          <p>© 2025 E-commerce Store. Built by Shreshth Behal</p>
-        </footer>
-      </div>
+        </div>
+      </PageShell>
     </>
   );
 }

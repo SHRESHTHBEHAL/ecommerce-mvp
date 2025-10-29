@@ -1,5 +1,6 @@
 import { GetServerSideProps } from 'next';
 import Head from 'next/head';
+import PageShell from '@/components/PageShell';
 import { Product } from '@/types/product';
 import { promises as fs } from 'fs';
 import path from 'path';
@@ -22,18 +23,11 @@ export default function Dashboard({ products, stats }: DashboardProps) {
         <meta name="description" content="Store dashboard and analytics" />
       </Head>
 
-      <div className="container">
-        <header className="header">
-          <h1>Dashboard</h1>
-          <nav className="nav">
-            <a href="/">Home</a>
-            <a href="/dashboard">Dashboard</a>
-            <a href="/admin">Admin</a>
-          </nav>
-        </header>
-
-        <main className="main">
+      <PageShell>
+        <div className="container">
           <div className="dashboard">
+            <h1 style={{ marginBottom: '30px', color: 'var(--color-secondary)' }}>Dashboard</h1>
+            
             <h2>Store Statistics</h2>
             <div className="stats-grid">
               <div className="stat-card">
@@ -82,12 +76,8 @@ export default function Dashboard({ products, stats }: DashboardProps) {
               </table>
             </div>
           </div>
-        </main>
-
-        <footer className="footer">
-          <p>© 2025 E-commerce Store. Built by Shreshth Behal</p>
-        </footer>
-      </div>
+        </div>
+      </PageShell>
     </>
   );
 }

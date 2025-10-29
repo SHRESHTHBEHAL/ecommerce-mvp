@@ -1,4 +1,6 @@
 import '../../styles/globals.css';
+import SiteHeaderAppRouter from '@/components/SiteHeaderAppRouter';
+import SiteFooter from '@/components/SiteFooter';
 
 export const metadata = {
   title: 'E-commerce Store',
@@ -12,7 +14,15 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body>
+        <div className="page-shell">
+          <SiteHeaderAppRouter />
+          <main className="page-main">
+            {children}
+          </main>
+          <SiteFooter />
+        </div>
+      </body>
     </html>
   );
 }
