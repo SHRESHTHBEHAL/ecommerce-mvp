@@ -26,52 +26,37 @@ export default async function RecommendationsPage() {
 
   return (
     <div className="container">
-      <header className="header">
-        <h1>Recommended Products</h1>
-        <nav className="nav">
-          <Link href="/">Home</Link>
-          <Link href="/dashboard">Dashboard</Link>
-          <Link href="/admin">Admin</Link>
-          <Link href="/recommendations">Recommendations</Link>
-        </nav>
-      </header>
-
-      <main className="main">
-        <p style={{ marginBottom: '30px', color: '#7f8c8d' }}>
-          Check out these hand-picked products just for you!
-        </p>
-        
-        <div className="product-grid">
-          {recommendations.map((product) => (
-            <div key={product.id} className="product-card">
-              <Link href={`/products/${product.slug}`}>
-                <div className="product-image-container">
-                  <img 
-                    src={product.image} 
-                    alt={product.name}
-                    className="product-image"
-                  />
-                  {product.featured && (
-                    <span className="featured-badge">Featured</span>
-                  )}
-                </div>
-                <div className="product-info">
-                  <h3 className="product-name">{product.name}</h3>
-                  <p className="product-category">{product.category}</p>
-                  <p className="product-price">${product.price.toFixed(2)}</p>
-                  <p className="product-stock">
-                    {product.stock > 0 ? `${product.stock} in stock` : 'Out of stock'}
-                  </p>
-                </div>
-              </Link>
-            </div>
-          ))}
-        </div>
-      </main>
-
-      <footer className="footer">
-        <p>© 2025 E-commerce Store. Built with App Router (Server Components)</p>
-      </footer>
+      <h1 style={{ marginBottom: '30px', color: 'var(--color-secondary)' }}>Recommended Products</h1>
+      <p style={{ marginBottom: '30px', color: 'var(--color-text-muted)' }}>
+        Check out these hand-picked products just for you!
+      </p>
+      
+      <div className="product-grid">
+        {recommendations.map((product) => (
+          <div key={product.id} className="product-card">
+            <Link href={`/products/${product.slug}`}>
+              <div className="product-image-container">
+                <img 
+                  src={product.image} 
+                  alt={product.name}
+                  className="product-image"
+                />
+                {product.featured && (
+                  <span className="featured-badge">Featured</span>
+                )}
+              </div>
+              <div className="product-info">
+                <h3 className="product-name">{product.name}</h3>
+                <p className="product-category">{product.category}</p>
+                <p className="product-price">${product.price.toFixed(2)}</p>
+                <p className="product-stock">
+                  {product.stock > 0 ? `${product.stock} in stock` : 'Out of stock'}
+                </p>
+              </div>
+            </Link>
+          </div>
+        ))}
+      </div>
     </div>
   );
 }
